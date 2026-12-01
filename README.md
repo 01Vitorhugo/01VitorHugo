@@ -63,35 +63,44 @@
 
 ### 🛠️ Stack
 
-**🎨 Front-end**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,tauri,html,css&perline=10" alt="Next.js, React, TypeScript, JavaScript, Tailwind, Tauri, HTML, CSS" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
-</p>
-
-**🗄️ Back-end e dados**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,prisma,nodejs,php,laravel&perline=10" alt="Supabase, PostgreSQL, Prisma, Node.js, PHP, Laravel" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/REST_API-0052CC?style=for-the-badge&logo=postman&logoColor=white" alt="REST API" />
-</p>
-
-**🚀 Infra, automação e IA**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,vercel&perline=10" alt="Docker, Linux, Git, GitHub, Vercel" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white" alt="Traefik" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-</p>
+<table align="center">
+  <tr>
+    <th align="center">🎨 Front-end</th>
+    <th align="center">🗄️ Back-end e dados</th>
+    <th align="center">🚀 Infra, automação e IA</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Next.js-1a1b27?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /><br />
+      <img src="https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /><br />
+      <img src="https://img.shields.io/badge/React_Native-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" /><br />
+      <img src="https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /><br />
+      <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /><br />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" /><br />
+      <img src="https://img.shields.io/badge/TanStack_Query-1a1b27?style=for-the-badge&logo=reactquery&logoColor=FF4154" alt="TanStack Query" /><br />
+      <img src="https://img.shields.io/badge/Tauri-1a1b27?style=for-the-badge&logo=tauri&logoColor=24C8DB" alt="Tauri" /><br />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Supabase-1a1b27?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" /><br />
+      <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /><br />
+      <img src="https://img.shields.io/badge/Prisma-1a1b27?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /><br />
+      <img src="https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" /><br />
+      <img src="https://img.shields.io/badge/PHP-1a1b27?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" /><br />
+      <img src="https://img.shields.io/badge/Laravel-1a1b27?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" /><br />
+      <img src="https://img.shields.io/badge/REST_API-1a1b27?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="REST API" /><br />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" /><br />
+      <img src="https://img.shields.io/badge/Traefik-1a1b27?style=for-the-badge&logo=traefikproxy&logoColor=24A1C1" alt="Traefik" /><br />
+      <img src="https://img.shields.io/badge/Linux-1a1b27?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" /><br />
+      <img src="https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" /><br />
+      <img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /><br />
+      <img src="https://img.shields.io/badge/Vercel-1a1b27?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /><br />
+      <img src="https://img.shields.io/badge/n8n-1a1b27?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" /><br />
+      <img src="https://img.shields.io/badge/Claude_Code-1a1b27?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" /><br />
+    </td>
+  </tr>
+</table>
 
 ---
 
